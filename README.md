@@ -1,0 +1,2 @@
+# HideAway
+A little hiding game I created on Gdevelop:  Sneak, hide, and escape in this simple yet hilarious getaway game!  Dodge the house occupants and hide behind furniture to avoid getting caught. The floors creak, footsteps grow closer, and every move could mean success—or total disaster!  With funny sound effects, charming visuals, and quirky NPCs, every escape attempt is a mix of tension and comedy. Can you slip out unnoticed, or will you get caught at the last second?  Stay hidden, stay quiet, and most importantly—don’t get caught!
